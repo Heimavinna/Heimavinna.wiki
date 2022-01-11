@@ -44,8 +44,8 @@ Tolli er vel skipulagður nemandi. Hann er að byrja á nýrri önn í skólanum
 
 
 1.	Tolli býr til áfanga/tasks
-2.      Setur þar inn heimanám/task dagsins í viðeigandi flipa
-2.	Fer heim
-3.	Gerir allt það sem stendur á listanum
-4.	Fær að njóta restina af deginum í það sem hann vill
+2.	Setur þar inn heimanám/task dagsins í viðeigandi flipa
+3.	Fer heim
+4.	Gerir allt það sem stendur á listanum
+5.	Fær að njóta restina af deginum í það sem hann vill
 
