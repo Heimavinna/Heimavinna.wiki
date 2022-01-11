@@ -40,10 +40,11 @@ Gunni er gleyminn frammhaldsskólanemandi. Hann er í nokkrum áföngum þar sem
 ## User story 2
 
 
-Tolli er vel skipulagður nemandi. Hann vill alltaf vera búinn með það heimanám sem sett er fyrir á hverjum degi til að minnka álag yfir önnina. Hann ákveður að nota heimavinnuskipulagsapp til að hafa allt heimanám á sama stað. Þangað inn setur hann heimanám sem núþegar er komið inn á Innu og það sem er ekki sett inn. Hann bætir einnig inn því sem hann þarf að gera yfir daginn t.d taka til eða fara út með hundinn. Tolli fer heim og lærir allt það sem stendur inná skipulagsappinu og veit þá að hann á inni tíma til að gera það sem hann vill þar sem hann er búinn með öll verkefni dagsins.
+Tolli er vel skipulagður nemandi. Hann er að byrja á nýrri önn í skólanum. Hann vill alltaf vera búinn með það heimanám sem sett er fyrir á hverjum degi til að minnka álag yfir önnina. Hann ákveður að nota heimavinnuskipulagsapp til að hafa allt heimanám á sama stað. Hann býr til flipa fyrir hvern áfanga fyrir sig og þangað inn setur hann heimanám sem núþegar er komið inn á Innu og það sem er ekki sett inn. Hann bætir einnig inn því sem hann þarf að gera yfir daginn t.d taka til eða fara út með hundinn. Tolli fer heim og lærir allt það sem stendur inná skipulagsappinu og veit þá að hann á inni tíma til að gera það sem hann vill þar sem hann er búinn með öll verkefni dagsins.
 
 
-1.	Tolli skrifar niður allt það sem hann þarf að gera á sama stað
+1.	Tolli býr til áfanga/tasks
+2.      Setur þar inn heimanám/task dagsins í viðeigandi flipa
 2.	Fer heim
 3.	Gerir allt það sem stendur á listanum
 4.	Fær að njóta restina af deginum í það sem hann vill
