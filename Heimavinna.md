@@ -10,6 +10,7 @@ Fólk sem vill mismunandi tabs fyrir fag/vinnu/íþróttir og skipuleggja sig ef
 
 ## Hvað:
 Stað til að skipuleggja heimavinnu eða tasks fyrir skóla/vinnu ef áfangasíða/skóli býður ekki uppá það.
+Einnig til að skipuleggja verkefni dagsins eða bara það sem þarf að klára fyrir daginn.
 
 
 
