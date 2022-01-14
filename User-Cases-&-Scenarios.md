@@ -1,3 +1,7 @@
+#Lýsing
+Heimavinna er vefapp sem gefur nemendum kleift að skrifa niður hjá sér það sem á eftir að læra heima fyrir hvern áfanga. Þar sem Inna býður nemendum sjálfum ekki uppá það þá ákváðum við að gera þessa síðu til þess. Nemendur geta skipt áföngum niður í flipa og skrifað við þá hvað þeir eiga eftir að gera og að verkefni loknu geta þeir þá hakað við flipann til að klára dæmið. Þetta er sniðug leið fyrir þá sem eiga erfitt með að skipuleggja sig eða vilja halda betur utan um heimanám eða jafnvel bara fyrir verkefni dagsins.
+
+
 # User Cases & Scenarios
 
 ## Hver:
