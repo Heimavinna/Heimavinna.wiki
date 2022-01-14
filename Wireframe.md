@@ -17,4 +17,4 @@ Myndir
 # Niðurstaða á login síður
 ![](https://github.com/Heimavinna/Heimavinna/blob/main/Myndir%3F/Login%20s%C3%AD%C3%B0a.png)
 # Niðurstaða á umhverfi
-![]()
+![](https://github.com/Heimavinna/Heimavinna/blob/main/Myndir%3F/Wireframe.png)
