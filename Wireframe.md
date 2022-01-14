@@ -13,3 +13,6 @@ Myndir
 ![](https://github.com/Heimavinna/Heimavinna/blob/main/271439364_294032896031738_6130987875718912908_n.jpg)
 # Hugmynd 7
 ![](https://github.com/Heimavinna/Heimavinna/blob/main/271441656_955431861776991_3141381129727600745_n.jpg)
+
+# Niðurstaða á login síður
+![](https://github.com/Heimavinna/Heimavinna/blob/main/Myndir%3F/Login%20s%C3%AD%C3%B0a.png)
