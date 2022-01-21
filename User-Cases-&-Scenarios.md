@@ -5,7 +5,7 @@ Heimavinna er vefapp sem gefur nemendum kleift að skrifa niður hjá sér það
 # User Cases & Scenarios
 
 ## Hver:
-Nemendur á frammhalds eða háskólastigi
+Nemendur á frammhaldsskólastigi.
 Fólk sem vill mismunandi tabs fyrir fag/vinnu/íþróttir og skipuleggja sig eftir fögum/vinnu.
 
 
