@@ -23,26 +23,24 @@ T.d Inna býður ekki nemendum uppá það að leyfa nemendum að skrifa niður 
 
 
 
-## User Story
+## Vandamál
 
 Gunni er gleyminn frammhaldsskólanemandi. Hann er í nokkrum áföngum þar sem kennararnir hans setja inn heimanámið á innu og öðrum ekki. Hann skrifar ekki niður heimanámið sitt og býst við því að muna það þegar hann þarf að byrja að læra. Hann byrjar á þeim verkefnum sem skráð eru á innu en þar sem hann er gleyminn og ekki með skipulagið í lagi þá heldur hann að hann sé búinn að læra heima eftir þessi verkefni. Hann mætir í skólann daginn eftir og er kominn eftirá. Þanning vindur það uppá sig þar til hann er að drukkna í námi.
 
 1.	Gunnar skrifar ekki niður heimavinnu sem er ekki sett á innu
-2.	Hann fer heim
-3.	Lærir það sem stendur á innu
-4.	Telur sig vera búinn að læra heima
-5.	Gerir einhvað annað
-6.	Mætir í skólann næsta dag 
-7.	Fattar að hann er kominn eftirá
-8.	Fer aftur heim
-9.	Lærir það sem er á Innu
-10.	Er kominn ennþá meira eftir á
-11.	Á endanum er hann að drukkna í heimanámi
-12.	Þarf að vinna helling upp
+2.	Lærir það sem stendur á innu
+3.	Telur sig vera búinn að læra heima
+4.	Gerir einhvað annað
+5.	Mætir í skólann næsta dag 
+6.	Fattar að hann er kominn eftirá
+7.	Lærir það sem er á Innu
+8.	Er kominn ennþá meira eftir á
+9.	Á endanum er hann að drukkna í heimanámi
+10.	Þarf að vinna helling upp
 
 
 
-## User story 2
+## Lausn
 
 
 Tolli er vel skipulagður nemandi. Hann er að byrja á nýrri önn í skólanum. Hann vill alltaf vera búinn með það heimanám sem sett er fyrir á hverjum degi til að minnka álag yfir önnina. Hann ákveður að nota heimavinnuskipulagsapp til að hafa allt heimanám á sama stað. Hann býr til flipa fyrir hvern áfanga fyrir sig og þangað inn setur hann heimanám sem núþegar er komið inn á Innu og það sem er ekki sett inn. Hann bætir einnig inn því sem hann þarf að gera yfir daginn t.d taka til eða fara út með hundinn. Tolli fer heim og lærir allt það sem stendur inná skipulagsappinu og veit þá að hann á inni tíma til að gera það sem hann vill þar sem hann er búinn með öll verkefni dagsins.
